@@ -1,0 +1,49 @@
+python main.py "C:\Users\Jetrois\Downloads\epub_to_audiobook\tobe\Celestial-Forge.epub" "C:\Users\Jetrois\Downloads\epub_to_audiobook\Done\CF" --tts edge --chapter_start 171
+
+
+
+"C:\Users\Jetrois\Downloads\epub_to_audiobook\tobe\Celestial-Forge.epub"
+
+
+"C:\Users\Jetrois\Downloads\epub_to_audiobook\Done\Optimal Robotics"
+
+
+python main.py "C:\Users\Jetrois\Downloads\epub_to_audiobook\tobe\Inherit.epub" "C:\Users\Jetrois\Downloads\epub_to_audiobook\Done\dv889\To Inherit the Stars" --tts edge --chapter_start 69
+
+
+
+
+
+
+
+python main.py "\\Jarvis\Volume3\Media\Audiobooks\AlSmash\An Everdistant Horizon\An_Everdistant_Horizon_Worm_Horizon_Series_Crossover_by_AlSmash.epub" "\\Jarvis\Volume3\Media\Audiobooks\AlSmash\An Everdistant Horizon" --tts edge --chapter_start 74
+
+
+
+
+
+
+
+python main.py "\\Jarvis\Volume3\Media\Audiobooks\Yuesya\Zenith of Stars\zenith_of_stars.epub" "\\Jarvis\Volume3\Media\Audiobooks\Yuesya\Zenith of Stars" --tts edge --chapter_start 102
+
+
+
+
+"\\Jarvis\Volume3\Media\Audiobooks\The Technomancer\Taylors Adventures in Ooo"
+
+
+
+
+
+
+
+The installed version of the NVIDIA graphics driver has known issues in D3D12.
+Please install the recommended driver version or switch to a different rendering API.
+
+Would you like to visit the following URL to download the driver?
+
+https://www.nvidia.com/download/index.aspx
+
+NVIDIA GeForce GTX 980 Ti
+Installed: 471.68
+Recommended: 536.40 or latest driver available
